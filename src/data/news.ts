@@ -10,8 +10,8 @@ export const NEWS_ITEMS: NewsItem[] = [
       'Universidad Católica de Trujillo firma Convenio Institucional con Promotora Virgen de la Puerta',
     summary:
       'La UCT firmó un nuevo convenio interinstitucional con la Promotora Educativa Virgen de la Puerta, que permitirá a nuestros estudiantes de Educación desarrollar sus prácticas en los colegios que agrupa esta institución.',
-    image: '/images/news/uct-agreement.jpg',
-    imageLarge: '/images/news/uct-agreement.jpg',
+    image: '/images/news/uct-agreement-signing.jpg',
+    imageLarge: '/images/news/uct-agreement-signing.jpg',
     paragraphs: [
       'La UCT firmó un nuevo convenio interinstitucional con la Promotora Educativa Virgen de la Puerta, que permitirá a nuestros estudiantes de Educación desarrollar sus prácticas en los colegios que agrupa esta institución. 👩🏻‍🏫',
       'Además, la plana docente y administrativa de los 4 colegios que impulsa la promotora podrán acceder a beneficios corporativos en los programas de maestrías y segundas especialidades que ofrece la Universidad Católica de Trujillo. 🙌🏻',
@@ -47,6 +47,22 @@ export const NEWS_ITEMS: NewsItem[] = [
       'Bajo el manto protector de la Virgen María, Madre nuestra, celebramos con alegría nuestra jornada espiritual comunitaria "Peregrinos de Santo Toribio".',
       'Estudiantes, docentes y familias compartieron dinámicas de empatía, oración y celebración que fortalecieron los lazos de pertenencia e interdependencia positiva que definen nuestro carisma institucional.',
       'Agradecemos a todos los miembros de la Comisión Pastoral y a las familias que hacen de nuestra escuela un verdadero faro de esperanza y amor fraterno.',
+    ],
+  },
+  {
+    id: 'navidad-2026',
+    badge: 'Feliz Navidad',
+    badgeClassName: 'bg-brand-crimson',
+    date: '12 de Noviembre, 2026',
+    title: 'Magia Navideña en CEBE Santo Toribio',
+    summary:
+      '¡La magia de la Navidad ya se siente y el sabor tradicional del Panetón Santo Toribio está listo para tu mesa! ',
+    image: '/images/news/christmas-panettone-2026.jpg',
+    imageLarge: '/images/news/christmas-panettone-2026.jpg',
+    paragraphs: [
+      '🌟 ¡La magia de la Navidad ya se siente y el sabor tradicional del Panetón Santo Toribio está listo para tu mesa! 🎄  ',
+      'Comparte momentos inolvidables en familia con nuestros deliciosos panetones de la Campaña Navideña 2026:',
+      '🎁 Comparte la dulzura de la Navidad. || 📞 ¡Haz tu pedido con anticipación al 949808 502!  ',
     ],
   },
 ]
